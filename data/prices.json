@@ -1,19 +1,19 @@
 {
  "app": "Syria Construction Prices",
  "schema": 1,
- "updated": "2026-12-08T06:53:25+03:00",
+ "updated": "2026-12-09T06:53:04+03:00",
  "fx": {
   "official": {
    "rate": 134.5,
-   "date": "2026-12-07",
-   "source": "CNN Business Arabic, Mon 7 Dec 2026 – Central Bank of Syria official rate buy 134 / sell 135 new SYP (average 134.50, unchanged); Opinyatimes 7 Dec and Akhbrna 7 Dec same",
-   "url": "https://cnnbusinessarabic.com/finance-markets/1154026/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-7-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9-%D8%AA%D8%B5%D8%B9%D8%AF"
+   "date": "2026-12-08",
+   "source": "Cairo Mubasher, Tue 8 Dec 2026 – Central Bank of Syria official rate buy 134 / sell 135 new SYP (average 134.50, unchanged)",
+   "url": "https://www.cairomubasher.com/264319"
   },
   "market": {
-   "rate": 155.0,
-   "date": "2026-12-07",
-   "source": "CNN Business Arabic, Mon 7 Dec 2026 – Damascus parallel market buy 154.50 / sell 155.50 new SYP (Hasakah 154.50 / 155.30); Opinyatimes 7 Dec gives 154.50 / 155.50 for Damascus, Aleppo and Idlib; Syria TV live page 7 Dec 15,450 / 15,550 old SYP (same)",
-   "url": "https://cnnbusinessarabic.com/finance-markets/1154026/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-7-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9-%D8%AA%D8%B5%D8%B9%D8%AF"
+   "rate": 154.75,
+   "date": "2026-12-08",
+   "source": "Cairo Mubasher, Tue 8 Dec 2026 – Damascus parallel market buy 154.50 / sell 155 new SYP (Hasakah 154.30 / 155); Liranews 8 Dec Damascus & Aleppo 154.50 / 155; Syfatora 9 Dec 154.50",
+   "url": "https://www.cairomubasher.com/264319"
   },
   "note": "New Syrian pound (2 zeros removed in 2026). Conversions use the market rate."
  },
@@ -265,6 +265,10 @@
     {
      "date": "2026-12-08",
      "usd": 796.6129
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 797.0732
     }
    ]
   },
@@ -496,6 +500,10 @@
     {
      "date": "2026-12-08",
      "usd": 145.1075
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 145.1831
     }
    ]
   },
@@ -738,6 +746,10 @@
     {
      "date": "2026-12-08",
      "usd": 110.0
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 110.0
     }
    ]
   },
@@ -960,6 +972,10 @@
     {
      "date": "2026-12-08",
      "usd": 25.4597
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 25.4818
     }
    ]
   },
@@ -1182,6 +1198,10 @@
     {
      "date": "2026-12-08",
      "usd": 25.0968
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 25.1163
     }
    ]
   },
@@ -1404,6 +1424,10 @@
     {
      "date": "2026-12-08",
      "usd": 0.3375
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 0.3377
     }
    ]
   },
@@ -1616,6 +1640,10 @@
     {
      "date": "2026-12-08",
      "usd": 102.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 102.5
     }
    ]
   },
@@ -1826,6 +1854,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 42.5
+    },
+    {
+     "date": "2026-12-09",
      "usd": 42.5
     }
    ]
@@ -2038,6 +2070,10 @@
     {
      "date": "2026-12-08",
      "usd": 17.0
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 17.0
     }
    ]
   },
@@ -2245,6 +2281,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 11.0
+    },
+    {
+     "date": "2026-12-09",
      "usd": 11.0
     }
    ]
@@ -2458,6 +2498,10 @@
     {
      "date": "2026-12-08",
      "usd": 3.75
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 3.75
     }
    ]
   },
@@ -2668,6 +2712,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 5.0
+    },
+    {
+     "date": "2026-12-09",
      "usd": 5.0
     }
    ]
@@ -2891,6 +2939,10 @@
     {
      "date": "2026-12-08",
      "usd": 2.375
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 2.375
     }
    ]
   },
@@ -3101,6 +3153,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 9.0
+    },
+    {
+     "date": "2026-12-09",
      "usd": 9.0
     }
    ]
@@ -3313,6 +3369,10 @@
     {
      "date": "2026-12-08",
      "usd": 4.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 4.5
     }
    ]
   },
@@ -3524,6 +3584,10 @@
     {
      "date": "2026-12-08",
      "usd": 5.0
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 5.0
     }
    ]
   },
@@ -3734,6 +3798,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 8.0
+    },
+    {
+     "date": "2026-12-09",
      "usd": 8.0
     }
    ]
@@ -3956,6 +4024,10 @@
     {
      "date": "2026-12-08",
      "usd": 11.25
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 11.25
     }
    ]
   },
@@ -4166,6 +4238,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 5.5
+    },
+    {
+     "date": "2026-12-09",
      "usd": 5.5
     }
    ]
@@ -4378,6 +4454,10 @@
     {
      "date": "2026-12-08",
      "usd": 10.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 10.5
     }
    ]
   },
@@ -4588,6 +4668,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 12.5
+    },
+    {
+     "date": "2026-12-09",
      "usd": 12.5
     }
    ]
@@ -4800,6 +4884,10 @@
     {
      "date": "2026-12-08",
      "usd": 32.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 32.5
     }
    ]
   },
@@ -5010,6 +5098,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 10.125
+    },
+    {
+     "date": "2026-12-09",
      "usd": 10.125
     }
    ]
@@ -5242,6 +5334,10 @@
     {
      "date": "2026-12-08",
      "usd": 3.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 3.5
     }
    ]
   },
@@ -5453,6 +5549,10 @@
     {
      "date": "2026-12-08",
      "usd": 37.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 37.5
     }
    ]
   },
@@ -5663,6 +5763,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 75.0
+    },
+    {
+     "date": "2026-12-09",
      "usd": 75.0
     }
    ]
@@ -5885,6 +5989,10 @@
     {
      "date": "2026-12-08",
      "usd": 9.75
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 9.75
     }
    ]
   },
@@ -6095,6 +6203,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 57.5
+    },
+    {
+     "date": "2026-12-09",
      "usd": 57.5
     }
    ]
@@ -6307,6 +6419,10 @@
     {
      "date": "2026-12-08",
      "usd": 29.0
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 29.0
     }
    ]
   },
@@ -6518,6 +6634,10 @@
     {
      "date": "2026-12-08",
      "usd": 43.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 43.5
     }
    ]
   },
@@ -6728,6 +6848,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 36.5
+    },
+    {
+     "date": "2026-12-09",
      "usd": 36.5
     }
    ]
@@ -6950,6 +7074,10 @@
     {
      "date": "2026-12-08",
      "usd": 57.25
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 57.25
     }
    ]
   },
@@ -7161,6 +7289,10 @@
     {
      "date": "2026-12-08",
      "usd": 77.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 77.5
     }
    ]
   },
@@ -7371,6 +7503,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 122.5
+    },
+    {
+     "date": "2026-12-09",
      "usd": 122.5
     }
    ]
@@ -7593,6 +7729,10 @@
     {
      "date": "2026-12-08",
      "usd": 110.0
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 110.0
     }
    ]
   },
@@ -7803,6 +7943,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 9.5
+    },
+    {
+     "date": "2026-12-09",
      "usd": 9.5
     }
    ]
@@ -8135,6 +8279,10 @@
     {
      "date": "2026-12-08",
      "usd": 75.0
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 75.0
     }
    ]
   },
@@ -8182,10 +8330,10 @@
      "low": 195,
      "high": 195,
      "currency": "SYP",
-     "date": "2026-11-29",
-     "source": "Al-Ain – fuel prices in Syria, Sun 29 Nov 2026",
-     "url": "https://al-ain.com/article/fuel-prices-syria-today",
-     "note": "Gasoline octane 95, unchanged since mid-Nov adjustment"
+     "date": "2026-12-08",
+     "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
+     "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
+     "note": "Gasoline octane 95, unchanged"
     }
    ],
    "history": [
@@ -8376,6 +8524,10 @@
     {
      "date": "2026-12-08",
      "usd": 1.2581
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 1.2601
     }
    ]
   },
@@ -8423,10 +8575,10 @@
      "low": 185,
      "high": 185,
      "currency": "SYP",
-     "date": "2026-11-29",
-     "source": "Al-Ain – fuel prices in Syria, Sun 29 Nov 2026",
-     "url": "https://al-ain.com/article/fuel-prices-syria-today",
-     "note": "Gasoline octane 90, unchanged"
+     "date": "2026-12-08",
+     "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
+     "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
+     "note": "Gasoline octane 90, stable since last adjustment"
     }
    ],
    "history": [
@@ -8617,6 +8769,10 @@
     {
      "date": "2026-12-08",
      "usd": 1.1935
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 1.1955
     }
    ]
   },
@@ -8664,10 +8820,10 @@
      "low": 150,
      "high": 150,
      "currency": "SYP",
-     "date": "2026-11-29",
-     "source": "Al-Ain – fuel prices in Syria, Sun 29 Nov 2026",
-     "url": "https://al-ain.com/article/fuel-prices-syria-today",
-     "note": "Diesel top tier 150 new SYP/l after −25 (−14.29%) mid-Nov cut"
+     "date": "2026-12-08",
+     "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
+     "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
+     "note": "Diesel top tier 150 new SYP/l; 175 tier cancelled mid-Nov 2026"
     }
    ],
    "history": [
@@ -8858,6 +9014,10 @@
     {
      "date": "2026-12-08",
      "usd": 0.9677
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 0.9693
     }
    ]
   },
@@ -8905,10 +9065,10 @@
      "low": 1600,
      "high": 1600,
      "currency": "SYP",
-     "date": "2026-11-29",
-     "source": "Al-Ain – fuel prices in Syria, Sun 29 Nov 2026",
-     "url": "https://al-ain.com/article/fuel-prices-syria-today",
-     "note": "10 kg household cylinder"
+     "date": "2026-12-08",
+     "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
+     "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
+     "note": "Household gas cylinder 10 kg"
     }
    ],
    "history": [
@@ -9099,6 +9259,10 @@
     {
      "date": "2026-12-08",
      "usd": 10.3226
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 10.3393
     }
    ]
   },
@@ -9340,6 +9504,10 @@
     {
      "date": "2026-12-08",
      "usd": 16.4032
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 16.4297
     }
    ]
   },
@@ -9551,6 +9719,10 @@
     {
      "date": "2026-12-08",
      "usd": 340.6452
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 341.1955
     }
    ]
   },
@@ -9761,6 +9933,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 16.5
+    },
+    {
+     "date": "2026-12-09",
      "usd": 16.5
     }
    ]
@@ -9973,6 +10149,10 @@
     {
      "date": "2026-12-08",
      "usd": 27.5
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 27.5
     }
    ]
   },
@@ -10183,6 +10363,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 35.0
+    },
+    {
+     "date": "2026-12-09",
      "usd": 35.0
     }
    ]
@@ -10396,6 +10580,10 @@
     {
      "date": "2026-12-08",
      "usd": 6.2323
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 6.2423
     }
    ]
   },
@@ -10619,6 +10807,10 @@
     {
      "date": "2026-12-08",
      "usd": 900.0
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 900.0
     }
    ]
   },
@@ -10841,6 +11033,10 @@
     {
      "date": "2026-12-08",
      "usd": 450.0
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 450.4039
     }
    ]
   },
@@ -11052,6 +11248,10 @@
     {
      "date": "2026-12-08",
      "usd": 1064.5161
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 1066.2359
     }
    ]
   },
@@ -11274,6 +11474,10 @@
     {
      "date": "2026-12-08",
      "usd": 347.7419
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 348.0937
     }
    ]
   },
@@ -11485,6 +11689,10 @@
     {
      "date": "2026-12-08",
      "usd": 1022.5806
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 1024.2326
     }
    ]
   },
@@ -11707,6 +11915,10 @@
     {
      "date": "2026-12-08",
      "usd": 168.1452
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 168.2754
     }
    ]
   },
@@ -11938,6 +12150,10 @@
     {
      "date": "2026-12-08",
      "usd": 81.0323
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 81.1632
     }
    ]
   },
@@ -12148,6 +12364,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 5.0
+    },
+    {
+     "date": "2026-12-09",
      "usd": 5.0
     }
    ]
@@ -12389,6 +12609,10 @@
     {
      "date": "2026-12-08",
      "usd": 206.25
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 206.25
     }
    ]
   },
@@ -12629,6 +12853,10 @@
     {
      "date": "2026-12-08",
      "usd": 448.125
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 448.125
     }
    ]
   },
@@ -12867,6 +13095,10 @@
     {
      "date": "2026-12-08",
      "usd": 240.625
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 240.625
     }
    ]
   },
@@ -13085,6 +13317,10 @@
     {
      "date": "2026-12-08",
      "usd": 0.9677
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 0.9693
     }
    ]
   },
@@ -13113,10 +13349,10 @@
      "low": 115,
      "high": 115,
      "currency": "SYP",
-     "date": "2026-11-29",
-     "source": "Al-Ain – fuel prices in Syria, Sun 29 Nov 2026",
-     "url": "https://al-ain.com/article/fuel-prices-syria-today",
-     "note": "Subsidised heating diesel, household quotas in several governorates"
+     "date": "2026-12-08",
+     "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
+     "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
+     "note": "Subsidised heating diesel, distributed by quota"
     }
    ],
    "history": [
@@ -13235,6 +13471,10 @@
     {
      "date": "2026-12-08",
      "usd": 0.7419
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 0.7431
     }
    ]
   },
@@ -13443,6 +13683,10 @@
     {
      "date": "2026-12-08",
      "usd": 4.1935
+    },
+    {
+     "date": "2026-12-09",
+     "usd": 4.2003
     }
    ]
   },
@@ -13648,6 +13892,10 @@
     },
     {
      "date": "2026-12-08",
+     "usd": 3.125
+    },
+    {
+     "date": "2026-12-09",
      "usd": 3.125
     }
    ]

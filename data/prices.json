@@ -1,19 +1,19 @@
 {
  "app": "Syria Construction Prices",
  "schema": 1,
- "updated": "2026-12-09T06:53:04+03:00",
+ "updated": "2026-12-10T07:00:38+03:00",
  "fx": {
   "official": {
    "rate": 134.5,
-   "date": "2026-12-08",
-   "source": "Cairo Mubasher, Tue 8 Dec 2026 – Central Bank of Syria official rate buy 134 / sell 135 new SYP (average 134.50, unchanged)",
-   "url": "https://www.cairomubasher.com/264319"
+   "date": "2026-12-09",
+   "source": "CNN Business Arabic, Wed 9 Dec 2026 – Central Bank of Syria official rate buy 134 / sell 135 new SYP (average 134.50, unchanged); Opinyatimes 9 Dec same",
+   "url": "https://cnnbusinessarabic.com/finance-markets/1154146/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9"
   },
   "market": {
    "rate": 154.75,
-   "date": "2026-12-08",
-   "source": "Cairo Mubasher, Tue 8 Dec 2026 – Damascus parallel market buy 154.50 / sell 155 new SYP (Hasakah 154.30 / 155); Liranews 8 Dec Damascus & Aleppo 154.50 / 155; Syfatora 9 Dec 154.50",
-   "url": "https://www.cairomubasher.com/264319"
+   "date": "2026-12-09",
+   "source": "CNN Business Arabic, Wed 9 Dec 2026 – Damascus parallel market buy 154.50 / sell 155 new SYP (Hasakah 154.30 / 155); Opinyatimes 9 Dec 154.50 / 155 for Damascus, Aleppo and Idlib; Liraty 9 Dec 13:10 154.25 / 154.75",
+   "url": "https://cnnbusinessarabic.com/finance-markets/1154146/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9"
   },
   "note": "New Syrian pound (2 zeros removed in 2026). Conversions use the market rate."
  },
@@ -51,10 +51,10 @@
      "low": 125000,
      "high": 140000,
      "currency": "SYP",
-     "date": "2026-09-24",
+     "date": "2026-11-11",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "12 mm and 14 mm bars, market price"
+     "note": "12 mm and 14 mm bars, market price (page updated 11 Nov 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -269,6 +269,10 @@
     {
      "date": "2026-12-09",
      "usd": 797.0732
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 797.0732
     }
    ]
   },
@@ -287,10 +291,10 @@
      "low": 19500,
      "high": 24000,
      "currency": "SYP",
-     "date": "2026-09-24",
+     "date": "2026-11-11",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "20 bags of 50 kg; ≈ 975–1,200 SYP per bag"
+     "note": "20 bags of 50 kg; ≈ 975–1,200 SYP per bag (page updated 11 Nov 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -503,6 +507,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 145.1831
+    },
+    {
+     "date": "2026-12-10",
      "usd": 145.1831
     }
    ]
@@ -750,6 +758,10 @@
     {
      "date": "2026-12-09",
      "usd": 110.0
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 110.0
     }
    ]
   },
@@ -768,10 +780,10 @@
      "low": 3500,
      "high": 5000,
      "currency": "SYP",
-     "date": "2026-09-24",
+     "date": "2026-11-11",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "Clean black/silt sand delivered to site"
+     "note": "Clean black/silt sand delivered to site (page updated 11 Nov 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -782,6 +794,16 @@
      "source": "Qiwaa – sand and gravel prices 2026",
      "url": "https://qiwaa.com/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B1%D9%85%D9%84-%D9%88%D8%A7%D9%84%D8%A8%D8%AD%D8%B5-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-2026/",
      "note": "Washed or building sand"
+    },
+    {
+     "region": "Syria (general)",
+     "low": 15,
+     "high": 22,
+     "currency": "USD",
+     "date": "2026-10-04",
+     "source": "CIP Syria – building cost guide 2026",
+     "url": "https://cip.sy/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1/",
+     "note": "Combined \"sand and gravel\" price; varies by area"
     }
    ],
    "history": [
@@ -976,6 +998,10 @@
     {
      "date": "2026-12-09",
      "usd": 25.4818
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 23.1546
     }
    ]
   },
@@ -994,10 +1020,10 @@
      "low": 3000,
      "high": 4500,
      "currency": "SYP",
-     "date": "2026-09-24",
+     "date": "2026-11-11",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "Fine concrete gravel"
+     "note": "Fine concrete gravel (page updated 11 Nov 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -1008,6 +1034,16 @@
      "source": "Qiwaa – sand and gravel prices 2026",
      "url": "https://qiwaa.com/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B1%D9%85%D9%84-%D9%88%D8%A7%D9%84%D8%A8%D8%AD%D8%B5-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-2026/",
      "note": "Fine to coarse, by grading"
+    },
+    {
+     "region": "Syria (general)",
+     "low": 15,
+     "high": 22,
+     "currency": "USD",
+     "date": "2026-10-04",
+     "source": "CIP Syria – building cost guide 2026",
+     "url": "https://cip.sy/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1/",
+     "note": "Combined \"sand and gravel\" price; varies by area"
     }
    ],
    "history": [
@@ -1202,6 +1238,10 @@
     {
      "date": "2026-12-09",
      "usd": 25.1163
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 22.9109
     }
    ]
   },
@@ -1220,10 +1260,10 @@
      "low": 38,
      "high": 55,
      "currency": "SYP",
-     "date": "2026-09-24",
+     "date": "2026-11-11",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "38 SYP for 15 cm, 55 SYP for 20 cm"
+     "note": "38 SYP for 15 cm, 55 SYP for 20 cm (page updated 11 Nov 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -1427,6 +1467,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 0.3377
+    },
+    {
+     "date": "2026-12-10",
      "usd": 0.3377
     }
    ]
@@ -1644,6 +1688,10 @@
     {
      "date": "2026-12-09",
      "usd": 102.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 102.5
     }
    ]
   },
@@ -1858,6 +1906,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 42.5
+    },
+    {
+     "date": "2026-12-10",
      "usd": 42.5
     }
    ]
@@ -2074,6 +2126,10 @@
     {
      "date": "2026-12-09",
      "usd": 17.0
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 17.0
     }
    ]
   },
@@ -2285,6 +2341,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 11.0
+    },
+    {
+     "date": "2026-12-10",
      "usd": 11.0
     }
    ]
@@ -2502,6 +2562,10 @@
     {
      "date": "2026-12-09",
      "usd": 3.75
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 3.75
     }
    ]
   },
@@ -2716,6 +2780,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 5.0
+    },
+    {
+     "date": "2026-12-10",
      "usd": 5.0
     }
    ]
@@ -2943,6 +3011,10 @@
     {
      "date": "2026-12-09",
      "usd": 2.375
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 2.375
     }
    ]
   },
@@ -3157,6 +3229,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 9.0
+    },
+    {
+     "date": "2026-12-10",
      "usd": 9.0
     }
    ]
@@ -3373,6 +3449,10 @@
     {
      "date": "2026-12-09",
      "usd": 4.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 4.5
     }
    ]
   },
@@ -3588,6 +3668,10 @@
     {
      "date": "2026-12-09",
      "usd": 5.0
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 5.0
     }
    ]
   },
@@ -3802,6 +3886,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 8.0
+    },
+    {
+     "date": "2026-12-10",
      "usd": 8.0
     }
    ]
@@ -4028,6 +4116,10 @@
     {
      "date": "2026-12-09",
      "usd": 11.25
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 11.25
     }
    ]
   },
@@ -4242,6 +4334,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 5.5
+    },
+    {
+     "date": "2026-12-10",
      "usd": 5.5
     }
    ]
@@ -4458,6 +4554,10 @@
     {
      "date": "2026-12-09",
      "usd": 10.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 10.5
     }
    ]
   },
@@ -4672,6 +4772,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 12.5
+    },
+    {
+     "date": "2026-12-10",
      "usd": 12.5
     }
    ]
@@ -4888,6 +4992,10 @@
     {
      "date": "2026-12-09",
      "usd": 32.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 32.5
     }
    ]
   },
@@ -5102,6 +5210,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 10.125
+    },
+    {
+     "date": "2026-12-10",
      "usd": 10.125
     }
    ]
@@ -5338,6 +5450,10 @@
     {
      "date": "2026-12-09",
      "usd": 3.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 3.5
     }
    ]
   },
@@ -5553,6 +5669,10 @@
     {
      "date": "2026-12-09",
      "usd": 37.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 37.5
     }
    ]
   },
@@ -5767,6 +5887,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 75.0
+    },
+    {
+     "date": "2026-12-10",
      "usd": 75.0
     }
    ]
@@ -5993,6 +6117,10 @@
     {
      "date": "2026-12-09",
      "usd": 9.75
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 9.75
     }
    ]
   },
@@ -6207,6 +6335,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 57.5
+    },
+    {
+     "date": "2026-12-10",
      "usd": 57.5
     }
    ]
@@ -6423,6 +6555,10 @@
     {
      "date": "2026-12-09",
      "usd": 29.0
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 29.0
     }
    ]
   },
@@ -6638,6 +6774,10 @@
     {
      "date": "2026-12-09",
      "usd": 43.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 43.5
     }
    ]
   },
@@ -6852,6 +6992,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 36.5
+    },
+    {
+     "date": "2026-12-10",
      "usd": 36.5
     }
    ]
@@ -7078,6 +7222,10 @@
     {
      "date": "2026-12-09",
      "usd": 57.25
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 57.25
     }
    ]
   },
@@ -7293,6 +7441,10 @@
     {
      "date": "2026-12-09",
      "usd": 77.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 77.5
     }
    ]
   },
@@ -7507,6 +7659,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 122.5
+    },
+    {
+     "date": "2026-12-10",
      "usd": 122.5
     }
    ]
@@ -7733,6 +7889,10 @@
     {
      "date": "2026-12-09",
      "usd": 110.0
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 110.0
     }
    ]
   },
@@ -7947,6 +8107,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 9.5
+    },
+    {
+     "date": "2026-12-10",
      "usd": 9.5
     }
    ]
@@ -8283,6 +8447,10 @@
     {
      "date": "2026-12-09",
      "usd": 75.0
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 75.0
     }
    ]
   },
@@ -8527,6 +8695,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 1.2601
+    },
+    {
+     "date": "2026-12-10",
      "usd": 1.2601
     }
    ]
@@ -8773,6 +8945,10 @@
     {
      "date": "2026-12-09",
      "usd": 1.1955
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 1.1955
     }
    ]
   },
@@ -9017,6 +9193,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 0.9693
+    },
+    {
+     "date": "2026-12-10",
      "usd": 0.9693
     }
    ]
@@ -9263,6 +9443,10 @@
     {
      "date": "2026-12-09",
      "usd": 10.3393
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 10.3393
     }
    ]
   },
@@ -9508,6 +9692,10 @@
     {
      "date": "2026-12-09",
      "usd": 16.4297
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 16.4297
     }
    ]
   },
@@ -9722,6 +9910,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 341.1955
+    },
+    {
+     "date": "2026-12-10",
      "usd": 341.1955
     }
    ]
@@ -9938,6 +10130,10 @@
     {
      "date": "2026-12-09",
      "usd": 16.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 16.5
     }
    ]
   },
@@ -10153,6 +10349,10 @@
     {
      "date": "2026-12-09",
      "usd": 27.5
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 27.5
     }
    ]
   },
@@ -10367,6 +10567,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 35.0
+    },
+    {
+     "date": "2026-12-10",
      "usd": 35.0
     }
    ]
@@ -10584,6 +10788,10 @@
     {
      "date": "2026-12-09",
      "usd": 6.2423
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 6.2423
     }
    ]
   },
@@ -10598,6 +10806,34 @@
    "tags": "foreman formani فورمان",
    "prices": [],
    "history": []
+  },
+  {
+   "id": "site-supervisor",
+   "category": "Labour",
+   "subcategory": "Salaries",
+   "name": "Site Supervisor",
+   "spec": "",
+   "unit": "month",
+   "kind": "market",
+   "tags": "site supervisor مشرف موقع",
+   "prices": [
+    {
+     "region": "Damascus",
+     "low": 500,
+     "high": 850,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Mid-level (3–8 years); junior $300–450, expert $850–1,400. Recruiter's range for the Damascus market"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "usd": 675.0
+    }
+   ]
   },
   {
    "id": "site-eng",
@@ -10811,6 +11047,10 @@
     {
      "date": "2026-12-09",
      "usd": 900.0
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 900.0
     }
    ]
   },
@@ -10829,8 +11069,8 @@
      "low": 30000,
      "high": 125000,
      "currency": "SYP",
-     "date": "2026-12-06",
-     "source": "Wazaif Syria – salary guide (updated 6 Dec 2026)",
+     "date": "2026-12-10",
+     "source": "Wazaif Syria – salary guide (updated 10 Dec 2026)",
      "url": "https://wazaifsyria.com/salary",
      "note": "Estimated range; average 60,000"
     },
@@ -10843,6 +11083,16 @@
      "source": "JobInSyria – salaries by profession 2026",
      "url": "https://jobinsyria.com/syria-salaries-by-profession-2026/",
      "note": "Civil/architectural engineer, rough estimate (article updated 6 Sep 2026)"
+    },
+    {
+     "region": "Damascus",
+     "low": 600,
+     "high": 1000,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Civil engineer. Mid-level (3–8 years); junior $350–500, expert $1,000–1,800. Recruiter's range for the Damascus market"
     }
    ],
    "history": [
@@ -11037,6 +11287,94 @@
     {
      "date": "2026-12-09",
      "usd": 450.4039
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 566.9359
+    }
+   ]
+  },
+  {
+   "id": "structural-eng",
+   "category": "Labour",
+   "subcategory": "Salaries",
+   "name": "Structural Engineer",
+   "spec": "",
+   "unit": "month",
+   "kind": "market",
+   "tags": "structural engineer مهندس إنشائي",
+   "prices": [
+    {
+     "region": "Damascus",
+     "low": 650,
+     "high": 1100,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Mid-level (3–8 years); junior $400–550, expert $1,100–2,000. Recruiter's range for the Damascus market"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "usd": 875.0
+    }
+   ]
+  },
+  {
+   "id": "mep-eng",
+   "category": "Labour",
+   "subcategory": "Salaries",
+   "name": "MEP Engineer",
+   "spec": "",
+   "unit": "month",
+   "kind": "market",
+   "tags": "mep engineer mechanical electrical plumbing مهندس ميكانيك كهرباء",
+   "prices": [
+    {
+     "region": "Damascus",
+     "low": 700,
+     "high": 1200,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Mid-level (3–8 years); junior $400–600, expert $1,200–2,000. Recruiter's range for the Damascus market"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "usd": 950.0
+    }
+   ]
+  },
+  {
+   "id": "qs-eng",
+   "category": "Labour",
+   "subcategory": "Salaries",
+   "name": "Quantity Surveyor",
+   "spec": "",
+   "unit": "month",
+   "kind": "market",
+   "tags": "quantity surveyor qs مهندس كميات",
+   "prices": [
+    {
+     "region": "Damascus",
+     "low": 600,
+     "high": 1000,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Mid-level (3–8 years); junior $350–500, expert $1,000–1,700. Recruiter's range for the Damascus market"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "usd": 800.0
     }
    ]
   },
@@ -11055,9 +11393,19 @@
      "low": 120000,
      "high": 210000,
      "currency": "SYP",
-     "date": "2026-12-06",
-     "source": "Wazaif Syria – salary guide (updated 6 Dec 2026)",
+     "date": "2026-12-10",
+     "source": "Wazaif Syria – salary guide (updated 10 Dec 2026)",
      "url": "https://wazaifsyria.com/salary"
+    },
+    {
+     "region": "Damascus",
+     "low": 900,
+     "high": 1500,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Mid-level (3–8 years); junior $500–750, expert $1,500–2,500. Recruiter's range for the Damascus market"
     }
    ],
    "history": [
@@ -11252,6 +11600,38 @@
     {
      "date": "2026-12-09",
      "usd": 1066.2359
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 1133.1179
+    }
+   ]
+  },
+  {
+   "id": "construction-mgr",
+   "category": "Labour",
+   "subcategory": "Salaries",
+   "name": "Construction Manager",
+   "spec": "",
+   "unit": "month",
+   "kind": "market",
+   "tags": "construction manager مدير إنشاءات",
+   "prices": [
+    {
+     "region": "Damascus",
+     "low": 1000,
+     "high": 1800,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Mid-level (3–8 years); expert $1,800–3,500. Recruiter's range for the Damascus market"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "usd": 1400.0
     }
    ]
   },
@@ -11270,8 +11650,8 @@
      "low": 25000,
      "high": 110000,
      "currency": "SYP",
-     "date": "2026-12-01",
-     "source": "Wazaif Syria – salary guide (updated 1 Dec 2026)",
+     "date": "2026-12-10",
+     "source": "Wazaif Syria – salary guide (updated 10 Dec 2026)",
      "url": "https://wazaifsyria.com/salary",
      "note": "Average 50,000"
     },
@@ -11284,6 +11664,16 @@
      "source": "JobInSyria – salaries by profession 2026",
      "url": "https://jobinsyria.com/syria-salaries-by-profession-2026/",
      "note": "Rough estimate (article updated 6 Sep 2026)"
+    },
+    {
+     "region": "Damascus",
+     "low": 450,
+     "high": 750,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Mid-level (3–8 years); junior $250–400, expert $750–1,200. Recruiter's range for the Damascus market"
     }
    ],
    "history": [
@@ -11478,6 +11868,10 @@
     {
      "date": "2026-12-09",
      "usd": 348.0937
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 432.0625
     }
    ]
   },
@@ -11496,9 +11890,19 @@
      "low": 122000,
      "high": 195000,
      "currency": "SYP",
-     "date": "2026-11-23",
-     "source": "Wazaif Syria – salary guide (updated 23 Nov 2026)",
+     "date": "2026-12-10",
+     "source": "Wazaif Syria – salary guide (updated 10 Dec 2026)",
      "url": "https://wazaifsyria.com/salary"
+    },
+    {
+     "region": "Damascus",
+     "low": 700,
+     "high": 1200,
+     "currency": "USD",
+     "date": "2026-11-23",
+     "source": "Jeser Human Capital – Syria salary guide 2026",
+     "url": "https://jeserhr.com/blog/daleel-rawatib-suriya-2026",
+     "note": "Mid-level (3–8 years); junior $450–650, expert $1,200–2,000. Recruiter's range for the Damascus market"
     }
    ],
    "history": [
@@ -11693,6 +12097,10 @@
     {
      "date": "2026-12-09",
      "usd": 1024.2326
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 987.1163
     }
    ]
   },
@@ -11711,8 +12119,8 @@
      "low": 15000,
      "high": 35000,
      "currency": "SYP",
-     "date": "2026-12-01",
-     "source": "Wazaif Syria – salary guide (updated 1 Dec 2026)",
+     "date": "2026-12-10",
+     "source": "Wazaif Syria – salary guide (updated 10 Dec 2026)",
      "url": "https://wazaifsyria.com/salary",
      "note": "Average 22,000"
     },
@@ -11919,6 +12327,10 @@
     {
      "date": "2026-12-09",
      "usd": 168.2754
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 168.2754
     }
    ]
   },
@@ -11947,10 +12359,10 @@
      "low": 12560,
      "high": 12560,
      "currency": "SYP",
-     "date": "2026-12-06",
-     "source": "Wazaif Syria – salary guide (updated 6 Dec 2026)",
+     "date": "2026-12-10",
+     "source": "Wazaif Syria – salary guide (updated 10 Dec 2026)",
      "url": "https://wazaifsyria.com/salary",
-     "note": "Decree 67 of 2026; confirmed on 6 Dec 2026 update"
+     "note": "Decree 67 of 2026; confirmed on 10 Dec 2026 update"
     },
     {
      "region": "Syria (general)",
@@ -12153,6 +12565,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 81.1632
+    },
+    {
+     "date": "2026-12-10",
      "usd": 81.1632
     }
    ]
@@ -12368,6 +12784,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 5.0
+    },
+    {
+     "date": "2026-12-10",
      "usd": 5.0
     }
    ]
@@ -12613,6 +13033,68 @@
     {
      "date": "2026-12-09",
      "usd": 206.25
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 206.25
+    }
+   ]
+  },
+  {
+   "id": "cost-by-gov",
+   "category": "Building Cost",
+   "subcategory": "Cost per m²",
+   "name": "Building Cost by Governorate (before finishing)",
+   "spec": "",
+   "unit": "m²",
+   "kind": "market",
+   "tags": "cost governorate damascus aleppo homs hama تكلفة البناء المحافظات حلب حمص حماة دمشق",
+   "prices": [
+    {
+     "region": "Damascus",
+     "low": 150,
+     "high": 180,
+     "currency": "USD",
+     "date": "2026-10-04",
+     "source": "CIP Syria – building cost guide 2026",
+     "url": "https://cip.sy/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1/",
+     "note": "Damascus and Rif Dimashq. Author estimate; source does not state the scope of this table – figures match its structure / structure + services tiers, not finishing"
+    },
+    {
+     "region": "Aleppo",
+     "low": 120,
+     "high": 160,
+     "currency": "USD",
+     "date": "2026-10-04",
+     "source": "CIP Syria – building cost guide 2026",
+     "url": "https://cip.sy/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1/",
+     "note": "Author estimate; source does not state the scope of this table – figures match its structure / structure + services tiers, not finishing"
+    },
+    {
+     "region": "Homs",
+     "low": 110,
+     "high": 150,
+     "currency": "USD",
+     "date": "2026-10-04",
+     "source": "CIP Syria – building cost guide 2026",
+     "url": "https://cip.sy/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1/",
+     "note": "Homs and Hama. Author estimate; source does not state the scope of this table – figures match its structure / structure + services tiers, not finishing"
+    },
+    {
+     "region": "Hama",
+     "low": 110,
+     "high": 150,
+     "currency": "USD",
+     "date": "2026-10-04",
+     "source": "CIP Syria – building cost guide 2026",
+     "url": "https://cip.sy/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1/",
+     "note": "Homs and Hama. Author estimate; source does not state the scope of this table – figures match its structure / structure + services tiers, not finishing"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "usd": 141.25
     }
    ]
   },
@@ -12857,6 +13339,10 @@
     {
      "date": "2026-12-09",
      "usd": 448.125
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 448.125
     }
    ]
   },
@@ -13099,6 +13585,10 @@
     {
      "date": "2026-12-09",
      "usd": 240.625
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 240.625
     }
    ]
   },
@@ -13321,6 +13811,10 @@
     {
      "date": "2026-12-09",
      "usd": 0.9693
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 0.9693
     }
    ]
   },
@@ -13474,6 +13968,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 0.7431
+    },
+    {
+     "date": "2026-12-10",
      "usd": 0.7431
     }
    ]
@@ -13687,6 +14185,10 @@
     {
      "date": "2026-12-09",
      "usd": 4.2003
+    },
+    {
+     "date": "2026-12-10",
+     "usd": 4.2003
     }
    ]
   },
@@ -13896,6 +14398,10 @@
     },
     {
      "date": "2026-12-09",
+     "usd": 3.125
+    },
+    {
+     "date": "2026-12-10",
      "usd": 3.125
     }
    ]

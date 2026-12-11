@@ -1,19 +1,19 @@
 {
  "app": "Syria Construction Prices",
  "schema": 1,
- "updated": "2026-12-10T07:00:38+03:00",
+ "updated": "2026-12-11T06:53:28+03:00",
  "fx": {
   "official": {
    "rate": 134.5,
-   "date": "2026-12-09",
-   "source": "CNN Business Arabic, Wed 9 Dec 2026 – Central Bank of Syria official rate buy 134 / sell 135 new SYP (average 134.50, unchanged); Opinyatimes 9 Dec same",
-   "url": "https://cnnbusinessarabic.com/finance-markets/1154146/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9"
+   "date": "2026-12-10",
+   "source": "CNN Business Arabic, Thu 10 Dec 2026 – Central Bank of Syria official rate buy 134 / sell 135 new SYP (average 134.50, unchanged); Opinyatimes and Liraty 10 Dec same",
+   "url": "https://cnnbusinessarabic.com/finance-markets/1154208/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9"
   },
   "market": {
-   "rate": 154.75,
-   "date": "2026-12-09",
-   "source": "CNN Business Arabic, Wed 9 Dec 2026 – Damascus parallel market buy 154.50 / sell 155 new SYP (Hasakah 154.30 / 155); Opinyatimes 9 Dec 154.50 / 155 for Damascus, Aleppo and Idlib; Liraty 9 Dec 13:10 154.25 / 154.75",
-   "url": "https://cnnbusinessarabic.com/finance-markets/1154146/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-9-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9"
+   "rate": 155.0,
+   "date": "2026-12-10",
+   "source": "Opinyatimes, Thu 10 Dec 2026 – Damascus/Aleppo/Idlib parallel market buy 154.75 / sell 155.25 new SYP; Liraty 10 Dec 14:10 same (Hasakah 155 / 155.5); CNN Business Arabic 10 Dec Damascus 154.80 / 155.30",
+   "url": "https://www.opinyatimes.com/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-10-%D8%AF%D9%8A%D8%B3/"
   },
   "note": "New Syrian pound (2 zeros removed in 2026). Conversions use the market rate."
  },
@@ -273,6 +273,10 @@
     {
      "date": "2026-12-10",
      "usd": 797.0732
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 796.6129
     }
    ]
   },
@@ -512,6 +516,10 @@
     {
      "date": "2026-12-10",
      "usd": 145.1831
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 145.1075
     }
    ]
   },
@@ -762,6 +770,10 @@
     {
      "date": "2026-12-10",
      "usd": 110.0
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 110.0
     }
    ]
   },
@@ -1002,6 +1014,10 @@
     {
      "date": "2026-12-10",
      "usd": 23.1546
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 23.1398
     }
    ]
   },
@@ -1242,6 +1258,10 @@
     {
      "date": "2026-12-10",
      "usd": 22.9109
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 22.8978
     }
    ]
   },
@@ -1472,6 +1492,10 @@
     {
      "date": "2026-12-10",
      "usd": 0.3377
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 0.3375
     }
    ]
   },
@@ -1692,6 +1716,10 @@
     {
      "date": "2026-12-10",
      "usd": 102.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 102.5
     }
    ]
   },
@@ -1910,6 +1938,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 42.5
+    },
+    {
+     "date": "2026-12-11",
      "usd": 42.5
     }
    ]
@@ -2130,6 +2162,10 @@
     {
      "date": "2026-12-10",
      "usd": 17.0
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 17.0
     }
    ]
   },
@@ -2345,6 +2381,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 11.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 11.0
     }
    ]
@@ -2566,6 +2606,10 @@
     {
      "date": "2026-12-10",
      "usd": 3.75
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 3.75
     }
    ]
   },
@@ -2784,6 +2828,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 5.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 5.0
     }
    ]
@@ -3015,6 +3063,10 @@
     {
      "date": "2026-12-10",
      "usd": 2.375
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 2.375
     }
    ]
   },
@@ -3233,6 +3285,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 9.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 9.0
     }
    ]
@@ -3453,6 +3509,10 @@
     {
      "date": "2026-12-10",
      "usd": 4.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 4.5
     }
    ]
   },
@@ -3672,6 +3732,10 @@
     {
      "date": "2026-12-10",
      "usd": 5.0
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 5.0
     }
    ]
   },
@@ -3890,6 +3954,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 8.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 8.0
     }
    ]
@@ -4120,6 +4188,10 @@
     {
      "date": "2026-12-10",
      "usd": 11.25
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 11.25
     }
    ]
   },
@@ -4338,6 +4410,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 5.5
+    },
+    {
+     "date": "2026-12-11",
      "usd": 5.5
     }
    ]
@@ -4558,6 +4634,10 @@
     {
      "date": "2026-12-10",
      "usd": 10.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 10.5
     }
    ]
   },
@@ -4776,6 +4856,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 12.5
+    },
+    {
+     "date": "2026-12-11",
      "usd": 12.5
     }
    ]
@@ -4996,6 +5080,10 @@
     {
      "date": "2026-12-10",
      "usd": 32.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 32.5
     }
    ]
   },
@@ -5214,6 +5302,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 10.125
+    },
+    {
+     "date": "2026-12-11",
      "usd": 10.125
     }
    ]
@@ -5454,6 +5546,10 @@
     {
      "date": "2026-12-10",
      "usd": 3.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 3.5
     }
    ]
   },
@@ -5673,6 +5769,10 @@
     {
      "date": "2026-12-10",
      "usd": 37.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 37.5
     }
    ]
   },
@@ -5891,6 +5991,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 75.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 75.0
     }
    ]
@@ -6121,6 +6225,10 @@
     {
      "date": "2026-12-10",
      "usd": 9.75
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 9.75
     }
    ]
   },
@@ -6339,6 +6447,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 57.5
+    },
+    {
+     "date": "2026-12-11",
      "usd": 57.5
     }
    ]
@@ -6559,6 +6671,10 @@
     {
      "date": "2026-12-10",
      "usd": 29.0
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 29.0
     }
    ]
   },
@@ -6778,6 +6894,10 @@
     {
      "date": "2026-12-10",
      "usd": 43.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 43.5
     }
    ]
   },
@@ -6996,6 +7116,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 36.5
+    },
+    {
+     "date": "2026-12-11",
      "usd": 36.5
     }
    ]
@@ -7226,6 +7350,10 @@
     {
      "date": "2026-12-10",
      "usd": 57.25
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 57.25
     }
    ]
   },
@@ -7445,6 +7573,10 @@
     {
      "date": "2026-12-10",
      "usd": 77.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 77.5
     }
    ]
   },
@@ -7663,6 +7795,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 122.5
+    },
+    {
+     "date": "2026-12-11",
      "usd": 122.5
     }
    ]
@@ -7893,6 +8029,10 @@
     {
      "date": "2026-12-10",
      "usd": 110.0
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 110.0
     }
    ]
   },
@@ -8111,6 +8251,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 9.5
+    },
+    {
+     "date": "2026-12-11",
      "usd": 9.5
     }
    ]
@@ -8451,6 +8595,10 @@
     {
      "date": "2026-12-10",
      "usd": 75.0
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 75.0
     }
    ]
   },
@@ -8464,16 +8612,6 @@
    "kind": "official",
    "tags": "benzine benzin بنزين",
    "prices": [
-    {
-     "region": "Syria (general)",
-     "low": 195,
-     "high": 195,
-     "currency": "SYP",
-     "date": "2026-11-15",
-     "source": "Banker.news – Syria fuel price committee decision (effective 15 Nov 2026)",
-     "url": "https://www.banker.news/160790",
-     "note": "Kept unchanged in 15 Nov 2026 decision"
-    },
     {
      "region": "Syria (general)",
      "currency": "SYP",
@@ -8501,6 +8639,16 @@
      "date": "2026-12-08",
      "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
      "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
+     "note": "Gasoline octane 95, unchanged"
+    },
+    {
+     "region": "Syria (general)",
+     "currency": "SYP",
+     "date": "2026-12-10",
+     "source": "Liraty – fuel prices (homepage, updated Thu 10 Dec 2026 14:10)",
+     "url": "https://liraty.com/",
+     "low": 195,
+     "high": 195,
      "note": "Gasoline octane 95, unchanged"
     }
    ],
@@ -8700,6 +8848,10 @@
     {
      "date": "2026-12-10",
      "usd": 1.2601
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 1.2581
     }
    ]
   },
@@ -8713,16 +8865,6 @@
    "kind": "official",
    "tags": "benzine بنزين",
    "prices": [
-    {
-     "region": "Syria (general)",
-     "low": 185,
-     "high": 185,
-     "currency": "SYP",
-     "date": "2026-11-15",
-     "source": "Banker.news – Syria fuel price committee decision (effective 15 Nov 2026)",
-     "url": "https://www.banker.news/160790",
-     "note": "Kept unchanged in 15 Nov 2026 decision"
-    },
     {
      "region": "Syria (general)",
      "currency": "SYP",
@@ -8751,6 +8893,16 @@
      "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
      "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
      "note": "Gasoline octane 90, stable since last adjustment"
+    },
+    {
+     "region": "Syria (general)",
+     "currency": "SYP",
+     "date": "2026-12-10",
+     "source": "Liraty – fuel prices (homepage, updated Thu 10 Dec 2026 14:10)",
+     "url": "https://liraty.com/",
+     "low": 185,
+     "high": 185,
+     "note": "Gasoline octane 90, unchanged"
     }
    ],
    "history": [
@@ -8949,6 +9101,10 @@
     {
      "date": "2026-12-10",
      "usd": 1.1955
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 1.1935
     }
    ]
   },
@@ -8962,15 +9118,6 @@
    "kind": "official",
    "tags": "diesel mazout مازوت",
    "prices": [
-    {
-     "region": "Syria (general)",
-     "currency": "SYP",
-     "date": "2026-11-15",
-     "source": "Syrian Petroleum Company price list (via Syfatora, last updated 15 Nov 2026)",
-     "url": "https://syfatora.com/fuel",
-     "low": 150,
-     "high": 150
-    },
     {
      "region": "Syria (general)",
      "low": 150,
@@ -9000,6 +9147,16 @@
      "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
      "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
      "note": "Diesel top tier 150 new SYP/l; 175 tier cancelled mid-Nov 2026"
+    },
+    {
+     "region": "Syria (general)",
+     "currency": "SYP",
+     "date": "2026-12-10",
+     "source": "Liraty – fuel prices (homepage, updated Thu 10 Dec 2026 14:10)",
+     "url": "https://liraty.com/",
+     "low": 150,
+     "high": 150,
+     "note": "Mazout, unchanged"
     }
    ],
    "history": [
@@ -9198,6 +9355,10 @@
     {
      "date": "2026-12-10",
      "usd": 0.9693
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 0.9677
     }
    ]
   },
@@ -9211,16 +9372,6 @@
    "kind": "official",
    "tags": "gas ghaz غاز",
    "prices": [
-    {
-     "region": "Syria (general)",
-     "low": 1600,
-     "high": 1600,
-     "currency": "SYP",
-     "date": "2026-11-15",
-     "source": "Banker.news – Syria fuel price committee decision (effective 15 Nov 2026)",
-     "url": "https://www.banker.news/160790",
-     "note": "Household cylinder unchanged, 15 Nov 2026"
-    },
     {
      "region": "Syria (general)",
      "currency": "SYP",
@@ -9249,6 +9400,16 @@
      "source": "Al-Ain – fuel prices in Syria, Tue 8 Dec 2026",
      "url": "https://al-ain.com/article/fuel-prices-syria-december-8-2026",
      "note": "Household gas cylinder 10 kg"
+    },
+    {
+     "region": "Syria (general)",
+     "currency": "SYP",
+     "date": "2026-12-10",
+     "source": "Liraty – fuel prices (homepage, updated Thu 10 Dec 2026 14:10)",
+     "url": "https://liraty.com/",
+     "low": 1600,
+     "high": 1600,
+     "note": "Household gas cylinder 10 kg, unchanged"
     }
    ],
    "history": [
@@ -9447,6 +9608,10 @@
     {
      "date": "2026-12-10",
      "usd": 10.3393
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 10.3226
     }
    ]
   },
@@ -9696,6 +9861,10 @@
     {
      "date": "2026-12-10",
      "usd": 16.4297
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 16.4032
     }
    ]
   },
@@ -9915,6 +10084,10 @@
     {
      "date": "2026-12-10",
      "usd": 341.1955
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 340.6452
     }
    ]
   },
@@ -10133,6 +10306,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 16.5
+    },
+    {
+     "date": "2026-12-11",
      "usd": 16.5
     }
    ]
@@ -10353,6 +10530,10 @@
     {
      "date": "2026-12-10",
      "usd": 27.5
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 27.5
     }
    ]
   },
@@ -10571,6 +10752,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 35.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 35.0
     }
    ]
@@ -10792,6 +10977,10 @@
     {
      "date": "2026-12-10",
      "usd": 6.2423
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 6.2323
     }
    ]
   },
@@ -10831,6 +11020,10 @@
    "history": [
     {
      "date": "2026-12-10",
+     "usd": 675.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 675.0
     }
    ]
@@ -11050,6 +11243,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 900.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 900.0
     }
    ]
@@ -11291,6 +11488,10 @@
     {
      "date": "2026-12-10",
      "usd": 566.9359
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 566.6667
     }
    ]
   },
@@ -11318,6 +11519,10 @@
    "history": [
     {
      "date": "2026-12-10",
+     "usd": 875.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 875.0
     }
    ]
@@ -11347,6 +11552,10 @@
     {
      "date": "2026-12-10",
      "usd": 950.0
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 950.0
     }
    ]
   },
@@ -11374,6 +11583,10 @@
    "history": [
     {
      "date": "2026-12-10",
+     "usd": 800.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 800.0
     }
    ]
@@ -11604,6 +11817,10 @@
     {
      "date": "2026-12-10",
      "usd": 1133.1179
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 1132.2581
     }
    ]
   },
@@ -11631,6 +11848,10 @@
    "history": [
     {
      "date": "2026-12-10",
+     "usd": 1400.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 1400.0
     }
    ]
@@ -11872,6 +12093,10 @@
     {
      "date": "2026-12-10",
      "usd": 432.0625
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 431.828
     }
    ]
   },
@@ -12101,6 +12326,10 @@
     {
      "date": "2026-12-10",
      "usd": 987.1163
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 986.2903
     }
    ]
   },
@@ -12331,6 +12560,10 @@
     {
      "date": "2026-12-10",
      "usd": 168.2754
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 168.1452
     }
    ]
   },
@@ -12570,6 +12803,10 @@
     {
      "date": "2026-12-10",
      "usd": 81.1632
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 81.0323
     }
    ]
   },
@@ -12788,6 +13025,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 5.0
+    },
+    {
+     "date": "2026-12-11",
      "usd": 5.0
     }
    ]
@@ -13037,6 +13278,10 @@
     {
      "date": "2026-12-10",
      "usd": 206.25
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 206.25
     }
    ]
   },
@@ -13094,6 +13339,10 @@
    "history": [
     {
      "date": "2026-12-10",
+     "usd": 141.25
+    },
+    {
+     "date": "2026-12-11",
      "usd": 141.25
     }
    ]
@@ -13343,6 +13592,10 @@
     {
      "date": "2026-12-10",
      "usd": 448.125
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 448.125
     }
    ]
   },
@@ -13589,6 +13842,10 @@
     {
      "date": "2026-12-10",
      "usd": 240.625
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 240.625
     }
    ]
   },
@@ -13815,6 +14072,10 @@
     {
      "date": "2026-12-10",
      "usd": 0.9693
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 0.9677
     }
    ]
   },
@@ -13973,6 +14234,10 @@
     {
      "date": "2026-12-10",
      "usd": 0.7431
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 0.7419
     }
    ]
   },
@@ -14189,6 +14454,10 @@
     {
      "date": "2026-12-10",
      "usd": 4.2003
+    },
+    {
+     "date": "2026-12-11",
+     "usd": 4.1935
     }
    ]
   },
@@ -14402,6 +14671,10 @@
     },
     {
      "date": "2026-12-10",
+     "usd": 3.125
+    },
+    {
+     "date": "2026-12-11",
      "usd": 3.125
     }
    ]

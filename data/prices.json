@@ -1,19 +1,19 @@
 {
  "app": "Syria Construction Prices",
  "schema": 1,
- "updated": "2026-12-12T06:58:34+03:00",
+ "updated": "2026-12-13T06:56:12+03:00",
  "fx": {
   "official": {
    "rate": 134.5,
-   "date": "2026-12-11",
-   "source": "Opinyatimes, Fri 11 Dec 2026 – Central Bank of Syria official rate buy 134.00 / sell 135.00 new SYP (average 134.50, unchanged); Akhbrna 11 Dec same",
-   "url": "https://www.opinyatimes.com/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-11-%D8%AF%D9%8A%D8%B3/"
+   "date": "2026-12-12",
+   "source": "Opinyatimes, Sat 12 Dec 2026 – Central Bank of Syria official rate buy 134.00 / sell 135.00 new SYP (average 134.50, unchanged); Al-Ain and Liraty 12 Dec same",
+   "url": "https://www.opinyatimes.com/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12-%D8%AF%D9%8A%D8%B3%D9%85/"
   },
   "market": {
-   "rate": 155.0,
-   "date": "2026-12-11",
-   "source": "Opinyatimes, Fri 11 Dec 2026 – Damascus/Aleppo/Idlib parallel market buy 154.75 / sell 155.25 new SYP; Ultra Syria 11 Dec same (Hasakah 155.25 / 155.75)",
-   "url": "https://www.opinyatimes.com/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-11-%D8%AF%D9%8A%D8%B3/"
+   "rate": 156.0,
+   "date": "2026-12-12",
+   "source": "Liraty, Sat 12 Dec 2026 15:10 Damascus – parallel market Damascus/Aleppo/Idlib buy 155.75 / sell 156.25 new SYP (Hasakah 156.25 / 156.75); morning reports (Opinyatimes, Al-Ain 12 Dec) 154.75 / 155.25",
+   "url": "https://liraty.com/"
   },
   "note": "New Syrian pound (2 zeros removed in 2026). Conversions use the market rate."
  },
@@ -51,10 +51,10 @@
      "low": 125000,
      "high": 140000,
      "currency": "SYP",
-     "date": "2026-11-11",
+     "date": "2026-12-12",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "12 mm and 14 mm bars, market price (page updated 11 Nov 2026, price unchanged)"
+     "note": "12 mm and 14 mm bars, market price (page updated 12 Dec 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -69,12 +69,12 @@
     {
      "region": "Syria (general)",
      "currency": "USD",
-     "date": "2026-10-02",
+     "date": "2026-12-12",
      "source": "Yahya Construction – cost per m² 2026",
      "url": "https://yahyaconstruction.com/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D9%85%D8%AA%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/",
      "low": 850,
      "high": 950,
-     "note": "12 mm, retail estimate (page last updated 2 Oct 2026)"
+     "note": "12 mm, retail estimate (page last updated 12 Dec 2026, unchanged)"
     }
    ],
    "history": [
@@ -281,6 +281,10 @@
     {
      "date": "2026-12-12",
      "usd": 796.6129
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 794.7863
     }
    ]
   },
@@ -299,10 +303,10 @@
      "low": 19500,
      "high": 24000,
      "currency": "SYP",
-     "date": "2026-11-11",
+     "date": "2026-12-12",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "20 bags of 50 kg; ≈ 975–1,200 SYP per bag (page updated 11 Nov 2026, price unchanged)"
+     "note": "20 bags of 50 kg; ≈ 975–1,200 SYP per bag (page updated 12 Dec 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -316,12 +320,12 @@
     {
      "region": "Syria (general)",
      "currency": "USD",
-     "date": "2026-10-02",
+     "date": "2026-12-12",
      "source": "Yahya Construction – cost per m² 2026",
      "url": "https://yahyaconstruction.com/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D9%85%D8%AA%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/",
      "low": 150,
      "high": 180,
-     "note": "Cement per ton, retail estimate; bagged/bulk not specified"
+     "note": "Cement per ton, retail estimate; bagged/bulk not specified (page last updated 12 Dec 2026, unchanged)"
     }
    ],
    "history": [
@@ -528,6 +532,10 @@
     {
      "date": "2026-12-12",
      "usd": 145.1075
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 144.8077
     }
    ]
   },
@@ -786,6 +794,10 @@
     {
      "date": "2026-12-12",
      "usd": 110.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 110.0
     }
    ]
   },
@@ -804,10 +816,10 @@
      "low": 3500,
      "high": 5000,
      "currency": "SYP",
-     "date": "2026-11-11",
+     "date": "2026-12-12",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "Clean black/silt sand delivered to site (page updated 11 Nov 2026, price unchanged)"
+     "note": "Clean black/silt sand delivered to site (page updated 12 Dec 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -1034,6 +1046,10 @@
     {
      "date": "2026-12-12",
      "usd": 23.1398
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 23.0812
     }
    ]
   },
@@ -1052,10 +1068,10 @@
      "low": 3000,
      "high": 4500,
      "currency": "SYP",
-     "date": "2026-11-11",
+     "date": "2026-12-12",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "Fine concrete gravel (page updated 11 Nov 2026, price unchanged)"
+     "note": "Fine concrete gravel (page updated 12 Dec 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -1282,6 +1298,10 @@
     {
      "date": "2026-12-12",
      "usd": 22.8978
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 22.8462
     }
    ]
   },
@@ -1300,10 +1320,10 @@
      "low": 38,
      "high": 55,
      "currency": "SYP",
-     "date": "2026-11-11",
+     "date": "2026-12-12",
      "source": "Shofey – Damascus building material prices",
      "url": "https://shofey.com/blog/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AF%D9%85%D8%B4%D9%82",
-     "note": "38 SYP for 15 cm, 55 SYP for 20 cm (page updated 11 Nov 2026, price unchanged)"
+     "note": "38 SYP for 15 cm, 55 SYP for 20 cm (page updated 12 Dec 2026, price unchanged)"
     },
     {
      "region": "Syria (general)",
@@ -1520,6 +1540,10 @@
     {
      "date": "2026-12-12",
      "usd": 0.3375
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 0.3365
     }
    ]
   },
@@ -1748,6 +1772,10 @@
     {
      "date": "2026-12-12",
      "usd": 102.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 102.5
     }
    ]
   },
@@ -1974,6 +2002,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 42.5
+    },
+    {
+     "date": "2026-12-13",
      "usd": 42.5
     }
    ]
@@ -2202,6 +2234,10 @@
     {
      "date": "2026-12-12",
      "usd": 17.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 17.0
     }
    ]
   },
@@ -2425,6 +2461,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 11.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 11.0
     }
    ]
@@ -2654,6 +2694,10 @@
     {
      "date": "2026-12-12",
      "usd": 3.75
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 3.75
     }
    ]
   },
@@ -2880,6 +2924,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 5.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 5.0
     }
    ]
@@ -3119,6 +3167,10 @@
     {
      "date": "2026-12-12",
      "usd": 2.375
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 2.375
     }
    ]
   },
@@ -3345,6 +3397,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 9.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 9.0
     }
    ]
@@ -3573,6 +3629,10 @@
     {
      "date": "2026-12-12",
      "usd": 4.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 4.5
     }
    ]
   },
@@ -3800,6 +3860,10 @@
     {
      "date": "2026-12-12",
      "usd": 5.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 5.0
     }
    ]
   },
@@ -4026,6 +4090,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 8.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 8.0
     }
    ]
@@ -4264,6 +4332,10 @@
     {
      "date": "2026-12-12",
      "usd": 11.25
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 11.25
     }
    ]
   },
@@ -4490,6 +4562,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 5.5
+    },
+    {
+     "date": "2026-12-13",
      "usd": 5.5
     }
    ]
@@ -4718,6 +4794,10 @@
     {
      "date": "2026-12-12",
      "usd": 10.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 10.5
     }
    ]
   },
@@ -4944,6 +5024,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 12.5
+    },
+    {
+     "date": "2026-12-13",
      "usd": 12.5
     }
    ]
@@ -5172,6 +5256,10 @@
     {
      "date": "2026-12-12",
      "usd": 32.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 32.5
     }
    ]
   },
@@ -5398,6 +5486,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 10.125
+    },
+    {
+     "date": "2026-12-13",
      "usd": 10.125
     }
    ]
@@ -5646,6 +5738,10 @@
     {
      "date": "2026-12-12",
      "usd": 3.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 3.5
     }
    ]
   },
@@ -5873,6 +5969,10 @@
     {
      "date": "2026-12-12",
      "usd": 37.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 37.5
     }
    ]
   },
@@ -6099,6 +6199,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 75.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 75.0
     }
    ]
@@ -6337,6 +6441,10 @@
     {
      "date": "2026-12-12",
      "usd": 9.75
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 9.75
     }
    ]
   },
@@ -6563,6 +6671,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 57.5
+    },
+    {
+     "date": "2026-12-13",
      "usd": 57.5
     }
    ]
@@ -6791,6 +6903,10 @@
     {
      "date": "2026-12-12",
      "usd": 29.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 29.0
     }
    ]
   },
@@ -7018,6 +7134,10 @@
     {
      "date": "2026-12-12",
      "usd": 43.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 43.5
     }
    ]
   },
@@ -7244,6 +7364,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 36.5
+    },
+    {
+     "date": "2026-12-13",
      "usd": 36.5
     }
    ]
@@ -7482,6 +7606,10 @@
     {
      "date": "2026-12-12",
      "usd": 57.25
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 57.25
     }
    ]
   },
@@ -7709,6 +7837,10 @@
     {
      "date": "2026-12-12",
      "usd": 77.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 77.5
     }
    ]
   },
@@ -7935,6 +8067,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 122.5
+    },
+    {
+     "date": "2026-12-13",
      "usd": 122.5
     }
    ]
@@ -8173,6 +8309,10 @@
     {
      "date": "2026-12-12",
      "usd": 110.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 110.0
     }
    ]
   },
@@ -8399,6 +8539,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 9.5
+    },
+    {
+     "date": "2026-12-13",
      "usd": 9.5
     }
    ]
@@ -8747,6 +8891,10 @@
     {
      "date": "2026-12-12",
      "usd": 75.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 75.0
     }
    ]
   },
@@ -8792,8 +8940,8 @@
     {
      "region": "Syria (general)",
      "currency": "SYP",
-     "date": "2026-12-10",
-     "source": "Liraty – fuel prices (homepage, updated Thu 10 Dec 2026 14:10)",
+     "date": "2026-12-12",
+     "source": "Liraty – fuel prices (homepage, updated Sat 12 Dec 2026 15:10)",
      "url": "https://liraty.com/",
      "low": 195,
      "high": 195,
@@ -9004,6 +9152,10 @@
     {
      "date": "2026-12-12",
      "usd": 1.2581
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 1.25
     }
    ]
   },
@@ -9049,8 +9201,8 @@
     {
      "region": "Syria (general)",
      "currency": "SYP",
-     "date": "2026-12-10",
-     "source": "Liraty – fuel prices (homepage, updated Thu 10 Dec 2026 14:10)",
+     "date": "2026-12-12",
+     "source": "Liraty – fuel prices (homepage, updated Sat 12 Dec 2026 15:10)",
      "url": "https://liraty.com/",
      "low": 185,
      "high": 185,
@@ -9261,6 +9413,10 @@
     {
      "date": "2026-12-12",
      "usd": 1.1935
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 1.1859
     }
    ]
   },
@@ -9307,8 +9463,8 @@
     {
      "region": "Syria (general)",
      "currency": "SYP",
-     "date": "2026-12-10",
-     "source": "Liraty – fuel prices (homepage, updated Thu 10 Dec 2026 14:10)",
+     "date": "2026-12-12",
+     "source": "Liraty – fuel prices (homepage, updated Sat 12 Dec 2026 15:10)",
      "url": "https://liraty.com/",
      "low": 150,
      "high": 150,
@@ -9519,6 +9675,10 @@
     {
      "date": "2026-12-12",
      "usd": 0.9677
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 0.9615
     }
    ]
   },
@@ -9564,8 +9724,8 @@
     {
      "region": "Syria (general)",
      "currency": "SYP",
-     "date": "2026-12-10",
-     "source": "Liraty – fuel prices (homepage, updated Thu 10 Dec 2026 14:10)",
+     "date": "2026-12-12",
+     "source": "Liraty – fuel prices (homepage, updated Sat 12 Dec 2026 15:10)",
      "url": "https://liraty.com/",
      "low": 1600,
      "high": 1600,
@@ -9776,6 +9936,10 @@
     {
      "date": "2026-12-12",
      "usd": 10.3226
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 10.2564
     }
    ]
   },
@@ -10033,6 +10197,10 @@
     {
      "date": "2026-12-12",
      "usd": 16.4032
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 16.2981
     }
    ]
   },
@@ -10260,6 +10428,10 @@
     {
      "date": "2026-12-12",
      "usd": 340.6452
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 338.4615
     }
    ]
   },
@@ -10486,6 +10658,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 16.5
+    },
+    {
+     "date": "2026-12-13",
      "usd": 16.5
     }
    ]
@@ -10714,6 +10890,10 @@
     {
      "date": "2026-12-12",
      "usd": 27.5
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 27.5
     }
    ]
   },
@@ -10940,6 +11120,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 35.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 35.0
     }
    ]
@@ -11169,6 +11353,10 @@
     {
      "date": "2026-12-12",
      "usd": 6.2323
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 6.1923
     }
    ]
   },
@@ -11216,6 +11404,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 675.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 675.0
     }
    ]
@@ -11444,6 +11636,10 @@
     {
      "date": "2026-12-12",
      "usd": 900.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 900.0
     }
    ]
   },
@@ -11462,8 +11658,8 @@
      "low": 30000,
      "high": 125000,
      "currency": "SYP",
-     "date": "2026-12-12",
-     "source": "Wazaif Syria – salary guide (updated 12 Dec 2026)",
+     "date": "2026-12-13",
+     "source": "Wazaif Syria – salary guide (updated 13 Dec 2026)",
      "url": "https://wazaifsyria.com/salary",
      "note": "Estimated range; average 60,000"
     },
@@ -11692,6 +11888,10 @@
     {
      "date": "2026-12-12",
      "usd": 566.6667
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 565.5983
     }
    ]
   },
@@ -11727,6 +11927,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 875.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 875.0
     }
    ]
@@ -11764,6 +11968,10 @@
     {
      "date": "2026-12-12",
      "usd": 950.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 950.0
     }
    ]
   },
@@ -11799,6 +12007,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 800.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 800.0
     }
    ]
@@ -12037,6 +12249,10 @@
     {
      "date": "2026-12-12",
      "usd": 1132.2581
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 1128.8462
     }
    ]
   },
@@ -12072,6 +12288,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 1400.0
+    },
+    {
+     "date": "2026-12-13",
      "usd": 1400.0
     }
    ]
@@ -12321,6 +12541,10 @@
     {
      "date": "2026-12-12",
      "usd": 431.828
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 430.8974
     }
    ]
   },
@@ -12558,6 +12782,10 @@
     {
      "date": "2026-12-12",
      "usd": 986.2903
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 983.0128
     }
    ]
   },
@@ -12576,8 +12804,8 @@
      "low": 15000,
      "high": 35000,
      "currency": "SYP",
-     "date": "2026-12-12",
-     "source": "Wazaif Syria – salary guide (updated 12 Dec 2026)",
+     "date": "2026-12-13",
+     "source": "Wazaif Syria – salary guide (updated 13 Dec 2026)",
      "url": "https://wazaifsyria.com/salary",
      "note": "Average 22,000"
     },
@@ -12796,6 +13024,10 @@
     {
      "date": "2026-12-12",
      "usd": 168.1452
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 167.6282
     }
    ]
   },
@@ -12824,10 +13056,10 @@
      "low": 12560,
      "high": 12560,
      "currency": "SYP",
-     "date": "2026-12-12",
-     "source": "Wazaif Syria – salary guide (updated 12 Dec 2026)",
+     "date": "2026-12-13",
+     "source": "Wazaif Syria – salary guide (updated 13 Dec 2026)",
      "url": "https://wazaifsyria.com/salary",
-     "note": "Decree 67 of 2026; confirmed on 12 Dec 2026 update"
+     "note": "Decree 67 of 2026; confirmed on 13 Dec 2026 update"
     },
     {
      "region": "Syria (general)",
@@ -13043,6 +13275,10 @@
     {
      "date": "2026-12-12",
      "usd": 81.0323
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 80.5128
     }
    ]
   },
@@ -13270,6 +13506,10 @@
     {
      "date": "2026-12-12",
      "usd": 5.0
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 5.0
     }
    ]
   },
@@ -13304,12 +13544,12 @@
     {
      "region": "Syria (general)",
      "currency": "USD",
-     "date": "2026-10-02",
+     "date": "2026-12-12",
      "source": "Yahya Construction – cost per m² 2026",
      "url": "https://yahyaconstruction.com/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D9%85%D8%AA%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/",
      "low": 200,
      "high": 350,
-     "note": "Shell (structure only) estimate"
+     "note": "Shell (structure only) estimate (page last updated 12 Dec 2026, unchanged)"
     },
     {
      "region": "Hama",
@@ -13526,6 +13766,10 @@
     {
      "date": "2026-12-12",
      "usd": 206.25
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 206.25
     }
    ]
   },
@@ -13592,6 +13836,10 @@
     {
      "date": "2026-12-12",
      "usd": 141.25
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 141.25
     }
    ]
   },
@@ -13626,12 +13874,12 @@
     {
      "region": "Syria (general)",
      "currency": "USD",
-     "date": "2026-10-02",
+     "date": "2026-12-12",
      "source": "Yahya Construction – cost per m² 2026",
      "url": "https://yahyaconstruction.com/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D9%85%D8%AA%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/",
      "low": 350,
      "high": 650,
-     "note": "Structure + finishing total estimate"
+     "note": "Structure + finishing total estimate (page last updated 12 Dec 2026, unchanged)"
     },
     {
      "region": "Aleppo",
@@ -13848,6 +14096,10 @@
     {
      "date": "2026-12-12",
      "usd": 448.125
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 448.125
     }
    ]
   },
@@ -13880,15 +14132,6 @@
      "url": "https://gambinidesigns.com/blog/interior-finishing-cost-syria-2026.html"
     },
     {
-     "region": "Homs",
-     "low": 165,
-     "high": 285,
-     "currency": "USD",
-     "date": "2026-09-01",
-     "source": "Gambini Designs – finishing cost 2026",
-     "url": "https://gambinidesigns.com/blog/interior-finishing-cost-syria-2026.html"
-    },
-    {
      "region": "Latakia",
      "low": 185,
      "high": 300,
@@ -13896,6 +14139,16 @@
      "date": "2026-09-01",
      "source": "Gambini Designs – finishing cost 2026",
      "url": "https://gambinidesigns.com/blog/interior-finishing-cost-syria-2026.html"
+    },
+    {
+     "region": "Syria (general)",
+     "low": 180,
+     "high": 250,
+     "currency": "USD",
+     "date": "2026-12-12",
+     "source": "Yahya Construction – cost per m² (page last updated 12 Dec 2026)",
+     "url": "https://yahyaconstruction.com/ar/%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D9%85%D8%AA%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/",
+     "note": "Mid-range finishing; economy 120–150, luxury 300–500+ USD/m²"
     }
    ],
    "history": [
@@ -14102,6 +14355,10 @@
     {
      "date": "2026-12-12",
      "usd": 240.625
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 238.125
     }
    ]
   },
@@ -14336,6 +14593,10 @@
     {
      "date": "2026-12-12",
      "usd": 0.9677
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 0.9615
     }
    ]
   },
@@ -14502,6 +14763,10 @@
     {
      "date": "2026-12-12",
      "usd": 0.7419
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 0.7372
     }
    ]
   },
@@ -14726,6 +14991,10 @@
     {
      "date": "2026-12-12",
      "usd": 4.1935
+    },
+    {
+     "date": "2026-12-13",
+     "usd": 4.1667
     }
    ]
   },
@@ -14947,6 +15216,10 @@
     },
     {
      "date": "2026-12-12",
+     "usd": 3.125
+    },
+    {
+     "date": "2026-12-13",
      "usd": 3.125
     }
    ]
